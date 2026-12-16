@@ -1,0 +1,22 @@
+name: Package Pantheon
+on:
+  push:
+    tags: ['v*']
+permissions:
+  contents: write
+jobs:
+  release:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - name: Match release tag and validate both packages
+        run: |
+          test "$GITHUB_REF_NAME" = "v$(jq -r .Version mod/modinfo.json)"
+          python3 scripts/validate.py
+          python3 scripts/package_release.py
+      - name: Publish packages
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create "$GITHUB_REF_NAME" dist/*.zip dist/SHA256SUMS --verify-tag \
+            --title "Pantheon: Lategame Armada $GITHUB_REF_NAME" --notes-file modio/changelog.md
