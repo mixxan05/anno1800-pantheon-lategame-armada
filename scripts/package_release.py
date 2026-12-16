@@ -1,7 +1,6 @@
 """Produce byte-stable ZIPs from checked-in runtime files."""
 import hashlib
 import json
-from pathlib import Path
 from zipfile import ZipFile, ZipInfo, ZIP_DEFLATED
 
 from validate import ROOT, validate
