@@ -1,0 +1,116 @@
+<ModOps>
+  <ModOp Type="add" Path="/TextExport/Texts">
+    <Text>
+      <GUID>1904850000</GUID>
+      <Text>Schwerfrachter Hephaistos</Text>
+    </Text>
+    <Text>
+      <GUID>1904850001</GUID>
+      <Text>Schlachtkreuzer Poseidon</Text>
+    </Text>
+    <Text>
+      <GUID>1904850002</GUID>
+      <Text>Flak-Schlachtschiff Artemis</Text>
+    </Text>
+    <Text>
+      <GUID>1904850003</GUID>
+      <Text>Transportzeppelin Hermes · Artillerie · Helium</Text>
+    </Text>
+    <Text>
+      <GUID>1904850004</GUID>
+      <Text>Kampfzeppelin Zeus · Artillerie · Helium</Text>
+    </Text>
+    <Text>
+      <GUID>1904850010</GUID>
+      <Text>Schwerfrachter Hephaistos · Luftabwehr</Text>
+    </Text>
+    <Text>
+      <GUID>1904850011</GUID>
+      <Text>Schlachtkreuzer Poseidon · Luftabwehr</Text>
+    </Text>
+    <Text>
+      <GUID>1904850012</GUID>
+      <Text>Flak-Schlachtschiff Artemis · Luftabwehr</Text>
+    </Text>
+    <Text>
+      <GUID>1904850013</GUID>
+      <Text>Transportzeppelin Hermes · Luftabwehr · Helium</Text>
+    </Text>
+    <Text>
+      <GUID>1904850014</GUID>
+      <Text>Kampfzeppelin Zeus · Luftabwehr · Helium</Text>
+    </Text>
+    <Text>
+      <GUID>1904850023</GUID>
+      <Text>Transportzeppelin Hermes · Artillerie · Arktisgas</Text>
+    </Text>
+    <Text>
+      <GUID>1904850024</GUID>
+      <Text>Kampfzeppelin Zeus · Artillerie · Arktisgas</Text>
+    </Text>
+    <Text>
+      <GUID>1904850033</GUID>
+      <Text>Transportzeppelin Hermes · Luftabwehr · Arktisgas</Text>
+    </Text>
+    <Text>
+      <GUID>1904850034</GUID>
+      <Text>Kampfzeppelin Zeus · Luftabwehr · Arktisgas</Text>
+    </Text>
+    <Text>
+      <GUID>1904850100</GUID>
+      <Text>Unter den stählernen Luken ruht der Bedarf einer ganzen Insel. Selbst voll beladen verliert der Frachter höchstens 15 % an Fahrt durch Fracht. Artillerie · 35 · 8 Slots · 4 Sockel</Text>
+    </Text>
+    <Text>
+      <GUID>1904850101</GUID>
+      <Text>Wenn Poseidon am Horizont erscheint, liegen die ersten Hafenanlagen schon in Reichweite. Artillerie · 255 · 2 Slots · 4 Sockel</Text>
+    </Text>
+    <Text>
+      <GUID>1904850102</GUID>
+      <Text>Die Mannschaft der Artemis hält Wache, bis der letzte Frachter im Hafen ist. Artillerie · 95 · 2 Slots · 4 Sockel</Text>
+    </Text>
+    <Text>
+      <GUID>1904850103</GUID>
+      <Text>Noch ehe die Turmuhr schlägt, ist die Gondel entladen. Schneller Umschlag und höchstens 15 % Fahrtverlust durch Fracht. Artillerie · 25 · 8 Slots · 4 Sockel</Text>
+    </Text>
+    <Text>
+      <GUID>1904850104</GUID>
+      <Text>Unter der mächtigen Hülle liegen zwei Abwurfschächte. Passende Abwurfwaren an Bord nehmen. Artillerie · 215 · 2 Slots · 4 Sockel</Text>
+    </Text>
+    <Text>
+      <GUID>1904850110</GUID>
+      <Text>Unter den stählernen Luken ruht der Bedarf einer ganzen Insel. Selbst voll beladen verliert der Frachter höchstens 15 % an Fahrt durch Fracht. Luftabwehr · 20 · 8 Slots · 4 Sockel</Text>
+    </Text>
+    <Text>
+      <GUID>1904850111</GUID>
+      <Text>Wenn Poseidon am Horizont erscheint, liegen die ersten Hafenanlagen schon in Reichweite. Luftabwehr · 35 · 2 Slots · 4 Sockel</Text>
+    </Text>
+    <Text>
+      <GUID>1904850112</GUID>
+      <Text>Die Mannschaft der Artemis hält Wache, bis der letzte Frachter im Hafen ist. Luftabwehr · 265 · 2 Slots · 4 Sockel</Text>
+    </Text>
+    <Text>
+      <GUID>1904850113</GUID>
+      <Text>Noch ehe die Turmuhr schlägt, ist die Gondel entladen. Schneller Umschlag und höchstens 15 % Fahrtverlust durch Fracht. Luftabwehr · 25 · 8 Slots · 4 Sockel</Text>
+    </Text>
+    <Text>
+      <GUID>1904850114</GUID>
+      <Text>Unter der mächtigen Hülle liegen zwei Abwurfschächte. Passende Abwurfwaren an Bord nehmen. Luftabwehr · 95 · 2 Slots · 4 Sockel</Text>
+    </Text>
+    <Text>
+      <GUID>1904850123</GUID>
+      <Text>Noch ehe die Turmuhr schlägt, ist die Gondel entladen. Schneller Umschlag und höchstens 15 % Fahrtverlust durch Fracht. Artillerie · 25 · 8 Slots · 4 Sockel</Text>
+    </Text>
+    <Text>
+      <GUID>1904850124</GUID>
+      <Text>Unter der mächtigen Hülle liegen zwei Abwurfschächte. Passende Abwurfwaren an Bord nehmen. Artillerie · 215 · 2 Slots · 4 Sockel</Text>
+    </Text>
+    <Text>
+      <GUID>1904850133</GUID>
+      <Text>Noch ehe die Turmuhr schlägt, ist die Gondel entladen. Schneller Umschlag und höchstens 15 % Fahrtverlust durch Fracht. Luftabwehr · 25 · 8 Slots · 4 Sockel</Text>
+    </Text>
+    <Text>
+      <GUID>1904850134</GUID>
+      <Text>Unter der mächtigen Hülle liegen zwei Abwurfschächte. Passende Abwurfwaren an Bord nehmen. Luftabwehr · 95 · 2 Slots · 4 Sockel</Text>
+    </Text>
+  </ModOp>
+</ModOps>

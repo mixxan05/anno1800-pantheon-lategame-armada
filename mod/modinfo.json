@@ -1,0 +1,28 @@
+{
+  "Anno": 7,
+  "Version": "1.0.0",
+  "CreatorName": "mixxan05",
+  "ModID": "mixxan05_PantheonLategameArmada",
+  "Category": {
+    "German": "Spielerlebnis",
+    "English": "Gameplay"
+  },
+  "ModName": {
+    "German": "Pantheon: Lategame Armada",
+    "English": "Pantheon: Lategame Armada"
+  },
+  "Description": {
+    "German": "Drei Dampfschiffe und zwei Luftschiffe ab dem ersten Investor.",
+    "English": "Three steamships and two airships from the first Investor."
+  },
+  "DLCDependencies": [
+    {
+      "DLC": "EmpireOfTheSkies",
+      "Dependant": "partly"
+    },
+    {
+      "DLC": "ThePassage",
+      "Dependant": "partly"
+    }
+  ]
+}

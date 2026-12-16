@@ -1,0 +1,116 @@
+<ModOps>
+  <ModOp Type="add" Path="/TextExport/Texts">
+    <Text>
+      <GUID>1904850000</GUID>
+      <Text>Heavy Freighter Hephaestus</Text>
+    </Text>
+    <Text>
+      <GUID>1904850001</GUID>
+      <Text>Battlecruiser Poseidon</Text>
+    </Text>
+    <Text>
+      <GUID>1904850002</GUID>
+      <Text>Flak Battleship Artemis</Text>
+    </Text>
+    <Text>
+      <GUID>1904850003</GUID>
+      <Text>Transport Airship Hermes · Artillery · Helium</Text>
+    </Text>
+    <Text>
+      <GUID>1904850004</GUID>
+      <Text>Combat Airship Zeus · Artillery · Helium</Text>
+    </Text>
+    <Text>
+      <GUID>1904850010</GUID>
+      <Text>Heavy Freighter Hephaestus · Air defence</Text>
+    </Text>
+    <Text>
+      <GUID>1904850011</GUID>
+      <Text>Battlecruiser Poseidon · Air defence</Text>
+    </Text>
+    <Text>
+      <GUID>1904850012</GUID>
+      <Text>Flak Battleship Artemis · Air defence</Text>
+    </Text>
+    <Text>
+      <GUID>1904850013</GUID>
+      <Text>Transport Airship Hermes · Air defence · Helium</Text>
+    </Text>
+    <Text>
+      <GUID>1904850014</GUID>
+      <Text>Combat Airship Zeus · Air defence · Helium</Text>
+    </Text>
+    <Text>
+      <GUID>1904850023</GUID>
+      <Text>Transport Airship Hermes · Artillery · Arctic gas</Text>
+    </Text>
+    <Text>
+      <GUID>1904850024</GUID>
+      <Text>Combat Airship Zeus · Artillery · Arctic gas</Text>
+    </Text>
+    <Text>
+      <GUID>1904850033</GUID>
+      <Text>Transport Airship Hermes · Air defence · Arctic gas</Text>
+    </Text>
+    <Text>
+      <GUID>1904850034</GUID>
+      <Text>Combat Airship Zeus · Air defence · Arctic gas</Text>
+    </Text>
+    <Text>
+      <GUID>1904850100</GUID>
+      <Text>Beneath the steel hatches lie supplies for an entire island. A full hold costs at most 15% of her speed. Artillery · 35 · 8 slots · 4 sockets</Text>
+    </Text>
+    <Text>
+      <GUID>1904850101</GUID>
+      <Text>By the time Poseidon breaks the horizon, the outer harbour is already within range. Artillery · 255 · 2 slots · 4 sockets</Text>
+    </Text>
+    <Text>
+      <GUID>1904850102</GUID>
+      <Text>The crew of Artemis stands watch until the last freighter reaches port. Artillery · 95 · 2 slots · 4 sockets</Text>
+    </Text>
+    <Text>
+      <GUID>1904850103</GUID>
+      <Text>Her gondola is empty before the clock strikes. Fast transfers and at most 15% speed loss from cargo. Artillery · 25 · 8 slots · 4 sockets</Text>
+    </Text>
+    <Text>
+      <GUID>1904850104</GUID>
+      <Text>Two drop shafts sit beneath the vast envelope. Load compatible drop goods before departure. Artillery · 215 · 2 slots · 4 sockets</Text>
+    </Text>
+    <Text>
+      <GUID>1904850110</GUID>
+      <Text>Beneath the steel hatches lie supplies for an entire island. A full hold costs at most 15% of her speed. Air defence · 20 · 8 slots · 4 sockets</Text>
+    </Text>
+    <Text>
+      <GUID>1904850111</GUID>
+      <Text>By the time Poseidon breaks the horizon, the outer harbour is already within range. Air defence · 35 · 2 slots · 4 sockets</Text>
+    </Text>
+    <Text>
+      <GUID>1904850112</GUID>
+      <Text>The crew of Artemis stands watch until the last freighter reaches port. Air defence · 265 · 2 slots · 4 sockets</Text>
+    </Text>
+    <Text>
+      <GUID>1904850113</GUID>
+      <Text>Her gondola is empty before the clock strikes. Fast transfers and at most 15% speed loss from cargo. Air defence · 25 · 8 slots · 4 sockets</Text>
+    </Text>
+    <Text>
+      <GUID>1904850114</GUID>
+      <Text>Two drop shafts sit beneath the vast envelope. Load compatible drop goods before departure. Air defence · 95 · 2 slots · 4 sockets</Text>
+    </Text>
+    <Text>
+      <GUID>1904850123</GUID>
+      <Text>Her gondola is empty before the clock strikes. Fast transfers and at most 15% speed loss from cargo. Artillery · 25 · 8 slots · 4 sockets</Text>
+    </Text>
+    <Text>
+      <GUID>1904850124</GUID>
+      <Text>Two drop shafts sit beneath the vast envelope. Load compatible drop goods before departure. Artillery · 215 · 2 slots · 4 sockets</Text>
+    </Text>
+    <Text>
+      <GUID>1904850133</GUID>
+      <Text>Her gondola is empty before the clock strikes. Fast transfers and at most 15% speed loss from cargo. Air defence · 25 · 8 slots · 4 sockets</Text>
+    </Text>
+    <Text>
+      <GUID>1904850134</GUID>
+      <Text>Two drop shafts sit beneath the vast envelope. Load compatible drop goods before departure. Air defence · 95 · 2 slots · 4 sockets</Text>
+    </Text>
+  </ModOp>
+</ModOps>

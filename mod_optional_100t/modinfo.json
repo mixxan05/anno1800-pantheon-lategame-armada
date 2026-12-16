@@ -1,0 +1,24 @@
+{
+  "Anno": 7,
+  "Version": "1.0.0",
+  "CreatorName": "mixxan05",
+  "ModID": "mixxan05_Pantheon100tCargoAddon",
+  "Category": {
+    "German": "Spielerlebnis",
+    "English": "Gameplay"
+  },
+  "ModName": {
+    "German": "[Optional] Pantheon 100 t Fracht",
+    "English": "[Optional] Pantheon 100t Cargo Addon"
+  },
+  "Description": {
+    "German": "Hephaistos und Hermes laden 100 t je Frachtslot.",
+    "English": "Hephaestus and Hermes carry 100 t per cargo slot."
+  },
+  "ModDependencies": [
+    "mixxan05_PantheonLategameArmada"
+  ],
+  "LoadAfterIds": [
+    "mixxan05_PantheonLategameArmada"
+  ]
+}
