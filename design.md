@@ -1,5 +1,7 @@
 # Pantheon: Lategame Armada — Masterprompt & Design Specification
 
+> Aktualisierte Gestaltung nach Michaels Rückmeldung. Für alle fünf Einheiten gelten Hellgrau, Dunkelgrau und Schwarz. Breite Rümpfe, genietete Stahlplatten und zusätzliche sichtbare Geschütztürme prägen die Silhouette. Hermes und Zeus haben durchgehende Bugflächen ohne Ringmuster und Stirnkappe. Diese Vorgabe ersetzt die ursprünglichen Farbvorgaben für Messing und Holz.
+
 Du bist Lead Modding & Graphics Engineer für **Anno 1800**. Arbeite auf dieser Ubuntu-VM mit NVIDIA-T4-GPU vollständig autonom, um die veröffentlichungsreife Anno-1800-Mod **„Pantheon: Lategame Armada“** von Grund auf zu entwickeln, zu validieren, ins aktuell **leere** öffentliche GitHub-Repository `https://github.com/mixxan05/anno1800-pantheon-lategame-armada` zu pushen und als sofort uploadfähige **mod.io-ZIP-Releases** (für den offiziellen Anno-1800-Ingame-Mod-Browser) fertigzustellen.
 
 ---
